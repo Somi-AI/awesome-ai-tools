@@ -638,6 +638,7 @@ Let me know if you'd like to include categories (e.g. Text Generation, Audio Too
 
 - [Future AGI](https://somi.ai/products/future-agi) -Build Trustworthy AI 10x Faster. [![link]](https://futureagi.com/)
 - [Windsor.ai](https://somi.ai/products/windsor-ai) - Connecting all your data. [![link]](https://windsor.ai/)
+- [Improvado AI Agent](https://improvado.io/products/ai-agent) - Compare campaign spend and conversions across connected ad accounts and schedule the results as a weekly report.
 
 ### AI Content Detectors
 
