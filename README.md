@@ -665,3 +665,4 @@ Let me know if you'd like to include categories (e.g. Text Generation, Audio Too
 - [Mindgrasp AI](https://somi.ai/products/mindgrasp-ai) - AI-powered learning assistant [![link]](https://www.mindgrasp.ai/)
 - [Pulse](https://pulsecorp.co) - AI-moderated customer interviews for market research. [![link]](https://pulsecorp.co)
 - [DisconfirmAI](https://disconfirmai.com/en) - Investment research platform that looks for disconfirming evidence before you form conviction.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Open 15-language medical reference directory, 16 browser-private clinical calculators, 5 SKILL.md skills, and zero-auth Remote MCP server.
