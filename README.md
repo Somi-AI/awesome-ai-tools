@@ -120,7 +120,7 @@ Let me know if you'd like to include categories (e.g. Text Generation, Audio Too
 - [Grok AI](https://somi.ai/products/groq) - Open-source platform for teams to build and iterate on AI features together.[![link]](https://groq.com/)
 - [Llama](https://somi.ai/products/llama) - The open-source AI models you can fine-tune, distill and deploy anywhere. [![link]](https://www.llama.com/)
 - [Dify](https://somi.ai/products/dify) - An open-source LLM app development platform. [![link]](https://dify.ai/)
-- [Sora By OpenAI](https://somi.ai/products/sora-by-open-ai) - Sora is a text-to-video model developed by OpenAI. [![link]](https://openai.com/sora/)
+- [Sora By OpenAI](https://somi.ai/products/sora-by-open-ai) - Sora is a text-to-video model developed by OpenAI. [![link]](https://openai.com/chatgpt/)com/sora/)
 - [FlowiseAI](https://somi.ai/products/flowise-ai) - Low-code LLM apps builder. [![link]](https://flowiseai.com/)
 - [Letta](https://somi.ai/products/letta) - Build and deploy AI agents that learn. [![link]](https://www.letta.com/)
 - [DeepSeek](https://somi.ai/products/deep-seek) - Build and deploy AI agents that learn. [![link]](https://www.deepseek.com/)
@@ -344,7 +344,7 @@ Let me know if you'd like to include categories (e.g. Text Generation, Audio Too
 - [Midjourney](https://somi.ai/products/midjourney) - Create AI-generated images from a text prompt. [![link]](https://www.midjourney.com/home)
 - [Stable Diffusion](https://somi.ai/products/stable-diffusion) - Open models in every modality,  for everyone, everywhere. [![link]](https://stability.ai/)
 - [Adobe Firefly](https://somi.ai/products/adobe-firefly/) - Create with Adobe Firefly generative AI. [![link]](https://www.adobe.com/products/firefly.html)
-- [DALL-E 3](https://somi.ai/products/dall-e-3/)) - Creating safe AGI that benefits all of humanity. [![link]](https://openai.com/index/dall-e-3/)
+- [DALL-E 3](https://somi.ai/products/dall-e-3/)) - Creating safe AGI that benefits all of humanity. [![link]](https://openai.com/chatgpt/)com/index/dall-e-3/)
 - [Magic Studio](https://somi.ai/products/magic-studio) - Make beautiful images with the magic of AI. [![link]](https://magicstudio.com/)
 - [Cabina AI](https://somi.ai/products/cabina-ai) - All-In-One AI chat for life & business. [![link]](https://cabina.ai/)
 - [NightCafe Studio](https://somi.ai/products/night-cafe-studio) - AI powered art studio. [![link]](https://creator.nightcafe.studio/)
@@ -353,7 +353,7 @@ Let me know if you'd like to include categories (e.g. Text Generation, Audio Too
 - [Vidu AI](https://somi.ai/products/vidu-ai) - Transforming concepts into reality. [![link]](https://www.vidu.com/)
 - [Craion AI](https://somi.ai/products/craion-ai) - Create AI Art with our free AI image generator. [![link]](https://www.craiyon.com/)
 - [KREA AI](https://somi.ai/products/krea-ai) - Delightful creative tools with AI inside. [![link]](https://www.krea.ai/)
-- [Sora By OpenAI](https://somi.ai/products/sora-by-open-ai) -  Sora is a text-to-video model developed by OpenAI. [![link]](https://openai.com/sora/)
+- [Sora By OpenAI](https://somi.ai/products/sora-by-open-ai) -  Sora is a text-to-video model developed by OpenAI. [![link]](https://openai.com/chatgpt/)com/sora/)
 - [VEED](https://somi.ai/products/veed) - AI-powered video creation for teams. [![link]](https://veed.sjv.io/LKg163)
 - [Pippit](https://somi.ai/products/pippit) - Your smart creative agent. [![link]](https://CapCutCreator.pxf.io/K0gGbv)
 - [KreadoAI](https://somi.ai/products/kreado-ai) - Design and ship your dream site. Zero code, maximum speed. [![link]](https://www.kreadoai.com/?via=somi-ai)
@@ -397,7 +397,7 @@ Let me know if you'd like to include categories (e.g. Text Generation, Audio Too
 
 - [Google AI Studio](https://somi.ai/products/google-ai-studio) - Built with the latest models from Google DeepMind. [![link]](https://aistudio.google.com/)
 - [Nim](https://somi.ai/products/nim) - The ultimate platform for AI video production. [![link]](https://nim.video/)
-- [Sora By OpenAI](https://somi.ai/products/sora-by-open-ai) - Sora is a text-to-video model developed by OpenAI. [![link]](https://openai.com/sora/)
+- [Sora By OpenAI](https://somi.ai/products/sora-by-open-ai) - Sora is a text-to-video model developed by OpenAI. [![link]](https://openai.com/chatgpt/)com/sora/)
 - [Flixier](https://somi.ai/products/flixier) - Create, edit and publish in minutes instead of hours or days. [![link]](https://flixier.com/)
 
 
@@ -446,7 +446,7 @@ Let me know if you'd like to include categories (e.g. Text Generation, Audio Too
 
 - [Google AI Studio](https://somi.ai/products/google-ai-studio) - Built with the latest models from Google DeepMind. [![link]](https://aistudio.google.com/)
 - [Nim](https://somi.ai/products/nim) - The ultimate platform for AI video production. [![link]](https://nim.video/)
-- [Sora By OpenAI](https://somi.ai/products/sora-by-open-ai) - Sora is a text-to-video model developed by OpenAI. [![link]](https://openai.com/sora/)
+- [Sora By OpenAI](https://somi.ai/products/sora-by-open-ai) - Sora is a text-to-video model developed by OpenAI. [![link]](https://openai.com/chatgpt/)com/sora/)
 - [Flixier](https://somi.ai/products/flixier) - Create, edit and publish in minutes instead of hours or days. [![link]](https://flixier.com/)
 - [klingAI](https://somi.ai/products/kling-ai) - All-in-one creative studio. [![link]](https://klingaiaffiliate.pxf.io/vPWKm3)
 - [Jimeng AI](https://somi.ai/products/jimeng-ai) -Instant creation from your inspiration. [![link]](https://jimeng.jianying.com/)
@@ -547,6 +547,7 @@ Let me know if you'd like to include categories (e.g. Text Generation, Audio Too
 - [Intercom](https://somi.ai/products/intercom) - AI-first customer service platform. [![link]](https://www.intercom.com/)
 - [Kimi AI](https://somi.ai/products/kimi-ai) - Built by moonshot AI to empower everyone to be superhuman. [![link]](https://kimi.ai/)
 - [ChatGPT by OpenAI](https://somi.ai/products/chat-gpt-by-open-ai) - ChatGPT helps you get answers, find inspiration and be more productive. [![link]](https://openai.com/chatgpt/)
+- [Seb AI](https://sebaioffical.lovable.app) - Free AI chat, no sign-up, models S1 Mini/S1/S1 Pro/S2/Coder/S3 free, S4/S4.1 premium.
 
 
 ### Email Marketing
