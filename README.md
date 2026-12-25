@@ -120,7 +120,7 @@ Let me know if you'd like to include categories (e.g. Text Generation, Audio Too
 - [Grok AI](https://somi.ai/products/groq) - Open-source platform for teams to build and iterate on AI features together.[![link]](https://groq.com/)
 - [Llama](https://somi.ai/products/llama) - The open-source AI models you can fine-tune, distill and deploy anywhere. [![link]](https://www.llama.com/)
 - [Dify](https://somi.ai/products/dify) - An open-source LLM app development platform. [![link]](https://dify.ai/)
-- [Sora By OpenAI](https://somi.ai/products/sora-by-open-ai) - Sora is a text-to-video model developed by OpenAI. [![link]](https://openai.com/chatgpt/)com/sora/)
+- [Sora By OpenAI](https://somi.ai/products/sora-by-open-ai) - Sora is a text-to-video model developed by OpenAI. [![link]](https://openai.com/sora/)
 - [FlowiseAI](https://somi.ai/products/flowise-ai) - Low-code LLM apps builder. [![link]](https://flowiseai.com/)
 - [Letta](https://somi.ai/products/letta) - Build and deploy AI agents that learn. [![link]](https://www.letta.com/)
 - [DeepSeek](https://somi.ai/products/deep-seek) - Build and deploy AI agents that learn. [![link]](https://www.deepseek.com/)
@@ -353,7 +353,7 @@ Let me know if you'd like to include categories (e.g. Text Generation, Audio Too
 - [Vidu AI](https://somi.ai/products/vidu-ai) - Transforming concepts into reality. [![link]](https://www.vidu.com/)
 - [Craion AI](https://somi.ai/products/craion-ai) - Create AI Art with our free AI image generator. [![link]](https://www.craiyon.com/)
 - [KREA AI](https://somi.ai/products/krea-ai) - Delightful creative tools with AI inside. [![link]](https://www.krea.ai/)
-- [Sora By OpenAI](https://somi.ai/products/sora-by-open-ai) -  Sora is a text-to-video model developed by OpenAI. [![link]](https://openai.com/chatgpt/)com/sora/)
+- [Sora By OpenAI](https://somi.ai/products/sora-by-open-ai) -  Sora is a text-to-video model developed by OpenAI. [![link]](https://openai.com/sora/)
 - [VEED](https://somi.ai/products/veed) - AI-powered video creation for teams. [![link]](https://veed.sjv.io/LKg163)
 - [Pippit](https://somi.ai/products/pippit) - Your smart creative agent. [![link]](https://CapCutCreator.pxf.io/K0gGbv)
 - [KreadoAI](https://somi.ai/products/kreado-ai) - Design and ship your dream site. Zero code, maximum speed. [![link]](https://www.kreadoai.com/?via=somi-ai)
@@ -397,7 +397,7 @@ Let me know if you'd like to include categories (e.g. Text Generation, Audio Too
 
 - [Google AI Studio](https://somi.ai/products/google-ai-studio) - Built with the latest models from Google DeepMind. [![link]](https://aistudio.google.com/)
 - [Nim](https://somi.ai/products/nim) - The ultimate platform for AI video production. [![link]](https://nim.video/)
-- [Sora By OpenAI](https://somi.ai/products/sora-by-open-ai) - Sora is a text-to-video model developed by OpenAI. [![link]](https://openai.com/chatgpt/)com/sora/)
+- [Sora By OpenAI](https://somi.ai/products/sora-by-open-ai) - Sora is a text-to-video model developed by OpenAI. [![link]](https://openai.com/sora/)
 - [Flixier](https://somi.ai/products/flixier) - Create, edit and publish in minutes instead of hours or days. [![link]](https://flixier.com/)
 
 
@@ -446,7 +446,7 @@ Let me know if you'd like to include categories (e.g. Text Generation, Audio Too
 
 - [Google AI Studio](https://somi.ai/products/google-ai-studio) - Built with the latest models from Google DeepMind. [![link]](https://aistudio.google.com/)
 - [Nim](https://somi.ai/products/nim) - The ultimate platform for AI video production. [![link]](https://nim.video/)
-- [Sora By OpenAI](https://somi.ai/products/sora-by-open-ai) - Sora is a text-to-video model developed by OpenAI. [![link]](https://openai.com/chatgpt/)com/sora/)
+- [Sora By OpenAI](https://somi.ai/products/sora-by-open-ai) - Sora is a text-to-video model developed by OpenAI. [![link]](https://openai.com/sora/)
 - [Flixier](https://somi.ai/products/flixier) - Create, edit and publish in minutes instead of hours or days. [![link]](https://flixier.com/)
 - [klingAI](https://somi.ai/products/kling-ai) - All-in-one creative studio. [![link]](https://klingaiaffiliate.pxf.io/vPWKm3)
 - [Jimeng AI](https://somi.ai/products/jimeng-ai) -Instant creation from your inspiration. [![link]](https://jimeng.jianying.com/)
