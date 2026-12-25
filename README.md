@@ -344,7 +344,7 @@ Let me know if you'd like to include categories (e.g. Text Generation, Audio Too
 - [Midjourney](https://somi.ai/products/midjourney) - Create AI-generated images from a text prompt. [![link]](https://www.midjourney.com/home)
 - [Stable Diffusion](https://somi.ai/products/stable-diffusion) - Open models in every modality,  for everyone, everywhere. [![link]](https://stability.ai/)
 - [Adobe Firefly](https://somi.ai/products/adobe-firefly/) - Create with Adobe Firefly generative AI. [![link]](https://www.adobe.com/products/firefly.html)
-- [DALL-E 3](https://somi.ai/products/dall-e-3/)) - Creating safe AGI that benefits all of humanity. [![link]](https://openai.com/chatgpt/)com/index/dall-e-3/)
+- [DALL-E 3](https://somi.ai/products/dall-e-3/)) - Creating safe AGI that benefits all of humanity. [![link]](https://openai.com/index/dall-e-3/)
 - [Magic Studio](https://somi.ai/products/magic-studio) - Make beautiful images with the magic of AI. [![link]](https://magicstudio.com/)
 - [Cabina AI](https://somi.ai/products/cabina-ai) - All-In-One AI chat for life & business. [![link]](https://cabina.ai/)
 - [NightCafe Studio](https://somi.ai/products/night-cafe-studio) - AI powered art studio. [![link]](https://creator.nightcafe.studio/)
