@@ -547,6 +547,7 @@ Let me know if you'd like to include categories (e.g. Text Generation, Audio Too
 - [Intercom](https://somi.ai/products/intercom) - AI-first customer service platform. [![link]](https://www.intercom.com/)
 - [Kimi AI](https://somi.ai/products/kimi-ai) - Built by moonshot AI to empower everyone to be superhuman. [![link]](https://kimi.ai/)
 - [ChatGPT by OpenAI](https://somi.ai/products/chat-gpt-by-open-ai) - ChatGPT helps you get answers, find inspiration and be more productive. [![link]](https://openai.com/chatgpt/)
+- [Seb AI](https://sebaioffical.lovable.app) - Free AI chat, no sign-up, models S1 Mini/S1/S1 Pro/S2/Coder/S3 free, S4/S4.1 premium.
 
 
 ### Email Marketing
