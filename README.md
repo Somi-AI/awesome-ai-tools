@@ -288,6 +288,7 @@ Let me know if you'd like to include categories (e.g. Text Generation, Audio Too
 - [Surfer](https://somi.ai/products/surfer) - Boost organic traffic, improve rankings, and grow your business. [![link]](https://surferseo.com/)
 - [Semrush](https://somi.ai/products/semrush) -Handle SEO, marketing, PPC, and social media from one platform [![link]](https://www.semrush.com/)
 - [Rankmath](https://somi.ai/products/rankmath) -SEO for WordPress made easy.[![link]](https://rankmath.com/)
+- [Pipeyield](https://github.com/Pipeyield/pipeyield-review) - Free, open-source SEO skills for AI agents (page audits, sitemaps, broken links), with Google Ads skills in the same repository.
 
 
 ### Human Resources
