@@ -156,6 +156,7 @@ Let me know if you'd like to include categories (e.g. Text Generation, Audio Too
 - [Browser Use](https://somi.ai/products/browser-use) - Make websites accessible for AI agents. [![link]](https://browser-use.com/)
 - [Cursor](https://somi.ai/products/cursor) - The AI code editor. [![link]](https://www.cursor.com/)
 - [bolt.new](https://somi.ai/products/bolt-new) - The AI code editor. [![link]](https://bolt.new/)
+- [NeoMundi Measurement MCP](https://github.com/neomundi-io/neomundi-measurement-mcp) - Inspect an existing AI response from an MCP client and see the provenance of each available measurement.
 
 
 ### SQL
