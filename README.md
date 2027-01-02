@@ -429,6 +429,7 @@ Let me know if you'd like to include categories (e.g. Text Generation, Audio Too
 
 - [Vidney](https://vidney.ai/): Browser workspace for text-to-video, image-to-video and pet-photo video effects, using shared credits and paid plans.
 - [SpokesX](https://www.spokesx.com/): AI spokesperson video creation and marketing workspace with reusable AI actors, brand context, pre-publish review workflows, and 10 free no-login browser planning tools (https://www.spokesx.com/tools).
+- [GenPlenty](https://genplenty.com/): Generate a short clip from a still image and a motion prompt, with an estimate of the credits needed before rendering.
 
 ### Video Editors
 
